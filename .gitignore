@@ -1,0 +1,83 @@
+# --- Owner-local files (intentionally not versioned) ---
+AGENTS.md
+
+# --- Secrets and credentials ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+client_secret*.json
+token*.json
+*.token
+secrets/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Node / frontend ---
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/coverage/
+playwright-report/
+test-results/
+
+# --- Datasets (raw/derived data stays out of Git; manifests are committed) ---
+research/datasets/raw/
+research/datasets/interim/
+research/datasets/processed/
+*.mbox
+*.pst
+
+# Real email samples must never be committed. Synthetic test fixtures belong in
+# backend/tests/fixtures/ and are explicitly re-included there.
+*.eml
+!backend/tests/fixtures/**/*.eml
+
+# --- Model artifacts and experiment output ---
+models/
+artifacts/
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.joblib
+*.pkl
+*.safetensors
+mlruns/
+wandb/
+
+# --- Local databases and logs ---
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
