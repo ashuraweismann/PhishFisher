@@ -1,0 +1,22 @@
+# Normalize line endings in the repository; check out with platform defaults.
+* text=auto
+
+# Shell scripts must use LF to run on Unix/Colab; PowerShell uses CRLF.
+*.sh    text eol=lf
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Keep notebooks and lockfiles stable across platforms.
+*.ipynb text eol=lf
+uv.lock text eol=lf
+
+# Binary files.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+*.zip   binary
+*.gz    binary
